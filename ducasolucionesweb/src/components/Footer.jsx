@@ -1,150 +1,136 @@
 import React from "react";
 import { useTranslation } from "react-i18next";
-import { IoLogoGithub } from "react-icons/io";
+import { IoLogoGithub, IoLogoWhatsapp } from "react-icons/io";
 import { FaLinkedin } from "react-icons/fa6";
 import { AiFillInstagram } from "react-icons/ai";
-import { FaMapMarkerAlt, FaEnvelope } from "react-icons/fa";
-import { IoLogoWhatsapp } from "react-icons/io";
-
-import logo from "../../public/logo.PNG";
+import { FiMapPin, FiMail } from "react-icons/fi";
 
 const Footer = () => {
   const { t } = useTranslation();
 
+  const links = [
+    { href: "#top", label: t("footer.links.home") },
+    { href: "#about", label: t("footer.links.about") },
+    { href: "#services", label: t("footer.links.services") },
+    { href: "#projects", label: t("footer.links.projects") },
+    { href: "#skills", label: t("footer.links.stack") },
+    { href: "#contact", label: t("footer.links.contact") },
+  ];
+
+  const socials = [
+    {
+      href: "https://github.com/genaroduca",
+      label: "GitHub",
+      icon: <IoLogoGithub size={16} />,
+    },
+    {
+      href: "https://www.linkedin.com/in/genaro-duca-473b39284/",
+      label: "LinkedIn",
+      icon: <FaLinkedin size={15} />,
+    },
+    {
+      href: "https://www.instagram.com/ducasoluciones/",
+      label: "Instagram",
+      icon: <AiFillInstagram size={16} />,
+    },
+    {
+      href: "https://wa.me/5492284515183",
+      label: "WhatsApp",
+      icon: <IoLogoWhatsapp size={16} />,
+    },
+  ];
+
   return (
-    <footer className="glass-card flex flex-col gap-10 p-[60px] text-[var(--text-color)] max-[768px]:p-6 max-[768px]:gap-8 ">
-      <div className="grid grid-cols-3 gap-12 max-[1080px]:grid-cols-1 max-[1080px]:gap-8 text-left max-[1080px]:text-center">
-        {/* Brand/Logo Column */}
-        <div className="flex flex-col gap-4 max-[1080px]:items-center">
-          <div className="flex flex-col gap-1 max-[1080px]:items-center">
-            <h3 className="font-bold text-[24px] text-[var(--icon-color)] tracking-tight leading-tight">
-              {t("header.portfolio")}
-            </h3>
-            <p className="text-[12px] text-[var(--text-color)] opacity-60 uppercase font-bold tracking-wider">
-              {t("footer.brand_subtitle")}
+    <footer className="w-full border-t border-[var(--border-color)] bg-[var(--surface-1)] text-left">
+      <div className="editorial-container py-16 md:py-20 flex flex-col gap-14">
+        <div className="grid grid-cols-1 md:grid-cols-12 gap-10">
+          {/* Brand Column */}
+          <div className="md:col-span-5 flex flex-col gap-4">
+            <a href="#top" className="flex items-center gap-3 w-fit group">
+              <img
+                src="/logo.PNG"
+                alt="Duca Soluciones Web"
+                className="h-9 w-9 object-contain shrink-0 transition-transform duration-200 group-hover:scale-[1.04]"
+              />
+              <span className="font-display font-semibold text-[15px] tracking-[-0.01em] text-[var(--text-primary)]">
+                {t("header.portfolio")}
+              </span>
+            </a>
+
+            <p className="text-[13.5px] leading-[1.68] text-[var(--text-secondary)] max-w-[360px]">
+              {t("footer.slogan")}
             </p>
           </div>
-          <p className="text-[14px] leading-relaxed opacity-80 max-w-[320px] max-[768px]:mx-auto">
-            {t("footer.slogan")}
-          </p>
-          <div className="flex flex-col items-center">
-            <img src={logo} alt="Logo" className="w-[80px]" />
+
+          {/* Navigation Column */}
+          <div className="md:col-span-3 flex flex-col gap-4">
+            <h3 className="font-mono-tech text-[10.5px] uppercase tracking-[0.18em] text-[var(--text-muted)]">
+              {t("footer.links_title")}
+            </h3>
+            <nav className="grid grid-cols-2 md:grid-cols-1 gap-y-2.5 gap-x-4">
+              {links.map((link) => (
+                <a
+                  key={link.href}
+                  href={link.href}
+                  className="text-[13.5px] text-[var(--text-secondary)] hover:text-[var(--text-primary)] transition-colors w-fit"
+                >
+                  {link.label}
+                </a>
+              ))}
+            </nav>
           </div>
-        </div>
 
-        {/* Quick Links Column */}
-        <div className="flex flex-col gap-4 max-[1080px]:gap-2 max-[1080px]:items-center">
-          <h3 className="font-bold text-[16px] text-[var(--icon-color)] uppercase tracking-wider">
-            {t("footer.links_title")}
-          </h3>
-          <nav className="flex flex-col gap-3 text-[14px] max-[1080px]:items-center">
-            <a
-              href="#"
-              className="hover:text-[var(--icon-color)] transition-all duration-300 hover:translate-x-[2px] w-fit"
-            >
-              {t("footer.links.home")}
-            </a>
-            <a
-              href="#about"
-              className="hover:text-[var(--icon-color)] transition-all duration-300 hover:translate-x-[2px] w-fit"
-            >
-              {t("footer.links.about")}
-            </a>
-            <a
-              href="#services"
-              className="hover:text-[var(--icon-color)] transition-all duration-300 hover:translate-x-[2px] w-fit"
-            >
-              {t("footer.links.services")}
-            </a>
-            <a
-              href="#projects"
-              className="hover:text-[var(--icon-color)] transition-all duration-300 hover:translate-x-[2px] w-fit"
-            >
-              {t("header.projects")}
-            </a>
-            <a
-              href="#contact"
-              className="hover:text-[var(--icon-color)] transition-all duration-300 hover:translate-x-[2px] w-fit"
-            >
-              {t("footer.links.contact")}
-            </a>
-          </nav>
-        </div>
+          {/* Direct Contact Column */}
+          <div className="md:col-span-4 flex flex-col gap-4">
+            <h3 className="font-mono-tech text-[10.5px] uppercase tracking-[0.18em] text-[var(--text-muted)]">
+              {t("footer.contact_title")}
+            </h3>
 
-        {/* Contact Info Column */}
-        <div className="flex flex-col gap-4 max-[1080px]:items-center">
-          <h3 className="font-bold text-[16px] text-[var(--icon-color)] uppercase tracking-wider">
-            {t("footer.contact_title")}
-          </h3>
-          <div className="flex flex-col gap-3 text-[14px] opacity-80 max-[1080px]:items-center">
-            <div className="flex items-center gap-2 max-[1080px]:justify-center">
-              <FaMapMarkerAlt className="text-[var(--icon-color)] shrink-0" />
-              <span>{t("footer.location")}</span>
+            <div className="flex flex-col gap-3 text-[13.5px] text-[var(--text-secondary)]">
+              <div className="flex items-center gap-2.5">
+                <FiMapPin size={14} className="text-[var(--text-muted)] shrink-0" />
+                <span>{t("footer.location")}</span>
+              </div>
+              <a
+                href="https://wa.me/5492284515183"
+                target="_blank"
+                rel="noreferrer"
+                className="flex items-center gap-2.5 hover:text-[var(--text-primary)] transition-colors w-fit"
+              >
+                <IoLogoWhatsapp size={15} className="text-[var(--text-muted)] shrink-0" />
+                <span>+54 9 2284 515183</span>
+              </a>
+              <a
+                href="mailto:ducasolucionesweb@gmail.com"
+                className="flex items-center gap-2.5 hover:text-[var(--text-primary)] transition-colors w-fit"
+              >
+                <FiMail size={14} className="text-[var(--text-muted)] shrink-0" />
+                <span>ducasolucionesweb@gmail.com</span>
+              </a>
             </div>
-            <a
-              href="https://wa.me/5492284515183"
-              target="_blank"
-              rel="noreferrer"
-              className="flex items-center gap-2 hover:text-[var(--icon-color)] transition-colors duration-300 w-fit"
-            >
-              <IoLogoWhatsapp className="text-[var(--icon-color)] shrink-0" />
-              <span>+54 9 2284 515183</span>
-            </a>
-            <a
-              href="mailto:ducasolucionesweb@gmail.com"
-              className="flex items-center gap-2 hover:text-[var(--icon-color)] transition-colors duration-300 w-fit"
-            >
-              <FaEnvelope className="text-[var(--icon-color)] shrink-0" />
-              <span>ducasolucionesweb@gmail.com</span>
-            </a>
-          </div>
 
-          {/* Social Icons row */}
-          <div className="flex gap-[12px] mt-2 max-[768px]:justify-center">
-            <a
-              href="https://github.com/genaroduca"
-              target="_blank"
-              rel="noreferrer"
-              className="text-[var(--icon-color)] hover:-translate-y-[2px] transition-all duration-300 p-2.5 rounded-full border border-[var(--card-border)] hover:bg-[var(--card-border)]"
-            >
-              <IoLogoGithub size={18} />
-            </a>
-
-            <a
-              href="https://www.linkedin.com/in/genaro-duca-473b39284/"
-              target="_blank"
-              rel="noreferrer"
-              className="text-[var(--icon-color)] hover:-translate-y-[2px] transition-all duration-300 p-2.5 rounded-full border border-[var(--card-border)] hover:bg-[var(--card-border)]"
-            >
-              <FaLinkedin size={18} />
-            </a>
-            <a
-              href="https://www.instagram.com/ducasoluciones/"
-              target="_blank"
-              rel="noreferrer"
-              className="text-[var(--icon-color)] hover:-translate-y-[2px] transition-all duration-300 p-2.5 rounded-full border border-[var(--card-border)] hover:bg-[var(--card-border)]"
-            >
-              <AiFillInstagram size={18} />
-            </a>
-
-            {/* <a
-              href="https://wa.me/5492284515183"
-              target="_blank"
-              rel="noreferrer"
-              className="text-[var(--icon-color)] hover:-translate-y-[2px] transition-all duration-300 p-2.5 rounded-full border border-[var(--card-border)] hover:bg-[var(--card-border)]"
-            >
-              <IoLogoWhatsapp size={18} />
-            </a> */}
+            <div className="flex items-center gap-2 pt-2">
+              {socials.map((social) => (
+                <a
+                  key={social.label}
+                  href={social.href}
+                  target="_blank"
+                  rel="noreferrer"
+                  aria-label={social.label}
+                  className="h-9 w-9 border border-[var(--border-color)] hover:border-[var(--border-strong)] hover:bg-[var(--surface-hover)] text-[var(--text-secondary)] hover:text-[var(--text-primary)] flex items-center justify-center transition-colors"
+                >
+                  {social.icon}
+                </a>
+              ))}
+            </div>
           </div>
         </div>
-      </div>
 
-      {/* Bottom Rights Row */}
-      <div className="border-t border-[var(--card-border)] pt-6 flex justify-between items-center text-[12px] opacity-60 flex-wrap gap-4 max-[1080px]:flex-col max-[1080px]:text-center">
-        <p>{t("footer.rights")}</p>
-        <p className="max-[768px]:hidden">
-          Designed & Built with ♥ by Genaro Duca
-        </p>
+        {/* Bottom Copyright Strip */}
+        <div className="pt-6 border-t border-[var(--border-color)] flex flex-col sm:flex-row items-start sm:items-center justify-between gap-2 font-mono-tech text-[11px] text-[var(--text-muted)]">
+          <p>{t("footer.rights")}</p>
+          <p>{t("footer.built_by")}</p>
+        </div>
       </div>
     </footer>
   );

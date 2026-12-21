@@ -11,8 +11,11 @@ const ChangeLanguage = () => {
 
   return (
     <button
-      className="border-none bg-transparent cursor-pointer text-[var(--text-color)] hover:-translate-y-[2px] text-[16px] flex items-center justify-center max-[768px]:text-[14px]"
+      type="button"
       onClick={toggleLanguage}
+      aria-label="Toggle language"
+      title={i18n.language === "en" ? "Cambiar a Español" : "Switch to English"}
+      className="h-9 px-2.5 flex items-center justify-center border border-[var(--border-color)] bg-transparent font-mono-tech text-[11px] font-medium tracking-[0.1em] text-[var(--text-secondary)] hover:text-[var(--text-primary)] hover:border-[var(--border-strong)] hover:bg-[var(--surface-hover)] transition-colors duration-200 cursor-pointer"
     >
       {i18n.language === "en" ? "ES" : "EN"}
     </button>

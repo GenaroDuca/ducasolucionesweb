@@ -5,236 +5,398 @@ const resources = {
   en: {
     translation: {
       header: {
+        brand: "DUCA",
+        brand_sub: "Soluciones Web",
         portfolio: "Duca Soluciones Web",
-        about: "About Me",
+        home: "Home",
+        about: "About",
         projects: "Projects",
         services: "Services",
+        stack: "Stack",
         contact: "Contact",
+        cta: "Start project",
         message: "Tailor-made solutions to take your business to the next level",
-        badge: "Premium Development"
+        badge: "Premium Development",
+      },
+      hero: {
+        eyebrow: "FULL STACK WEB DEVELOPMENT — INDEPENDENT STUDIO",
+        title_line1: "Custom web",
+        title_line2: "systems & software",
+        title_line3: "built to scale",
+        description:
+          "I'm Genaro Duca, Full Stack Web Developer behind Duca Soluciones Web. I build tailor-made web platforms, high-converting landing pages, and e-commerce solutions combining modern architecture with clean user experience.",
+        cta_primary: "Request proposal",
+        cta_secondary: "View projects",
+        status_label: "OPERATIONAL STATUS",
+        status_available: "AVAILABLE",
+        meta_profile_label: "DEVELOPER & STUDIO",
+        meta_profile_value: "Genaro Duca · Full Stack Web Developer",
+        meta_focus_label: "CORE SPECIALTIES",
+        meta_focus_value: "Custom Web Systems, E-commerce & Landing Pages",
+        meta_mode_label: "LOCATION & COVERAGE",
+        meta_mode_value: "Buenos Aires, AR — 100% Remote (Latam & Global)",
+        meta_response_label: "RESPONSE TIME",
+        meta_response_value: "Direct technical quote in < 24 hours",
+        footer_left: "DIRECT ENGINEERING WITHOUT INTERMEDIARIES",
+        footer_right: "DUCA SOLUCIONES WEB — BUENOS AIRES, AR",
       },
       about: {
-        title: "About Me",
+        eyebrow: "ABOUT ME",
+        title: "Clean architecture, direct execution",
         name: "Genaro Duca",
         description:
-          "Full Stack Web Developer. <br> I specialize in creating custom web systems, integrating modern architecture with a user-centric design.",
+          "I am a Full Stack Web Developer passionate about building clean, efficient, and scalable digital solutions. I work directly with entrepreneurs and businesses — from UX architecture and frontend engineering in React to backend management with NestJS and Supabase.",
+        pillars: {
+          profile: {
+            code: "GD",
+            title: "Genaro Duca",
+            role: "Founder & Full Stack Developer",
+            description:
+              "Direct, end-to-end execution without commercial intermediaries. Focused on turning business needs into fast, maintainable web applications with a minimalist aesthetic.",
+            label: "CORE FOCUS",
+            tags: ["Full Stack", "Custom Systems", "Clean UX", "Scalability"],
+          },
+          frontend: {
+            code: "FE",
+            title: "Frontend & UI Craft",
+            role: "Modern Interfaces & Conversion",
+            description:
+              "Responsive, accessible, and fast client-side engineering. Every interface is crafted for clarity, speed, and intuitive daily use on desktop and mobile.",
+            label: "SPECIALTIES",
+            tags: ["React", "Tailwind CSS", "JavaScript", "HTML5 / CSS3", "Figma"],
+          },
+          backend: {
+            code: "BE",
+            title: "Backend & Data",
+            role: "APIs, Databases & Automation",
+            description:
+              "Structured relational databases, real-time inventory synchronization, automated booking rules, and secure backend logic tailored to each business workflow.",
+            label: "SPECIALTIES",
+            tags: ["NestJS", "Supabase", "TypeScript", "PostgreSQL", "MySQL"],
+          },
+        },
         services: "My Services",
         lets_chat: "Contact me",
       },
       background: {
         title: "BACKGROUND",
-        p1: "I am a Full Stack Web Developer passionate about building clean, efficient, and scalable digital solutions. Having recently completed my professional training, I focus on the intersection of modern frontend architecture with React and robust backend management using and Supabase.",
-        p2: "I am currently developing a personal finance management system to optimize the control of expenses, income, and savings. Its objective is to offer a fluid and efficient experience that allows users to have total control over their finances for free and without restrictions.",
+        p1: "I am a Full Stack Web Developer passionate about building clean, efficient, and scalable digital solutions. I focus on the intersection of modern frontend architecture with React and robust backend management using NestJS (Node.js) and Supabase.",
+        p2: "I continuously build practical tools like Mis Finanzas to give users fluid, unrestricted control over personal expenses, income, and savings.",
       },
       tech_stack: {
-        title: "Tech Stack",
-        frontend: "Frontend Development",
-        backend: "Backend Development",
-        mobile: "Mobile Development",
-        tools: "Tools",
+        eyebrow: "TECH STACK",
+        title: "Technologies & tools in production",
+        subtitle:
+          "A focused, battle-tested stack chosen for development speed, reliability, and long-term maintainability.",
+        frontend: "Frontend",
+        backend: "Backend & Data",
+        tools: "Tools & Workflow",
       },
       projects: {
-        title: "Projects",
+        eyebrow: "PROJECTS",
+        title: "Selected projects & live systems",
+        subtitle:
+          "Real web platforms, management tools, and high-impact sites designed and engineered end-to-end.",
         expand: "Fullscreen",
+        filters: {
+          all: "All",
+          systems: "Web Systems",
+          web: "Web & Apps",
+        },
+        visit_live: "Open live project",
+        preview_only: "View gallery",
+        ina_category: "MANAGEMENT SYSTEM",
+        ina_metric: "Real-time stock · Sales & CRM",
         ina_description:
-          "Inventory and Sales Management System: Development of a comprehensive application for a fragrance business using React and Supabase. I implemented a scalable architecture for real-time stock management, customer registration, and sales tracking, prioritizing an intuitive and optimized interface for the business's operational efficiency.",
-        catube_description:
-          "CatTube: Streaming, E-commerce & Education. Development of a comprehensive video platform for creators using Node.js (Nest.js) and MySQL. I implemented a native online store, an educational module, and a custom discovery system, achieving a minimalist interface designed to centralize monetization, learning, and social interaction into a single, seamless experience.",
+          "Inventory and Sales Management System: Comprehensive custom application for a fragrance business built with React and Supabase. Scalable architecture for real-time stock control, customer registration, and sales tracking.",
+        opencourt_category: "WEB APP · BOOKING",
+        opencourt_metric: "Automated slots · Zero overlap",
         opencourt_description:
-          "OpenCourt is a comprehensive web application designed for the management, organization, and automated booking of tennis court slots. The system efficiently solves the challenge of handling fixed and recurring schedules through an optimized database architecture, ensuring real-time availability and preventing booking conflicts.",
-        misfinanzas_description:
-          "My Finances is a web application designed to help you track your expenses, income, and savings. Its goal is to provide a seamless and efficient experience that allows users to have complete control over their finances, free of charge.",
+          "OpenCourt is a web application designed for managing, organizing, and automating tennis court bookings. Solves fixed and recurring schedule conflicts through an optimized relational database architecture.",
+        ducaagrimensura_category: "LANDING PAGE",
+        ducaagrimensura_metric: "High conversion · Minimalist UX",
         ducaagrimensura_description:
-          "A professional, minimalist landing page designed for a land surveying firm. Focused on conversion and clean user experience, it showcases technical services dynamically.",
+          "A professional, minimalist landing page designed for a land surveying firm. Focused on conversion and clean user experience, presenting technical services dynamically.",
+        misfinanzas_category: "PERSONAL FINANCE APP",
+        misfinanzas_metric: "100% Free · Expenses & Savings",
+        misfinanzas_description:
+          "Mis Finanzas is a web application designed to track expenses, income, and savings with a seamless, uncluttered experience so users keep total control over their finances.",
+        catube_description:
+          "CatTube: Streaming, E-commerce & Education platform for creators built with Nest.js and MySQL.",
       },
-
       services: {
-        title: "Services",
-        subtitle: "Professional web development tailored to your business needs, with optimized performance and premium design.",
-        currency: "Currency",
-        ars: "ARS ($)",
-        usd: "USD ($)",
+        eyebrow: "SERVICES",
+        title: "End-to-end web solutions",
+        subtitle:
+          "Professional web development tailored to your business needs, with optimized performance and clean design.",
         ideal: "Ideal for:",
-        cta: "Inquire",
-        complexity: "Complexity",
-        duration: "Delivery Time",
-        weeks: "weeks",
-        weeks_plural: "weeks",
-        a_convenir: "To quote",
+        cta: "Inquire via WhatsApp",
         items: {
           landing: {
             title: "Landing Page",
-            description: "A single-page website focused on a single objective (e.g. promoting a special offer, capturing leads, or presenting a new service). It is direct, minimalist, and designed to convert visitors into clients.",
-            ideal: "Marketing campaigns, launches, or businesses seeking absolute simplicity.",
-            price_ars: "$350,000 - $600,000 ARS",
-            price_usd: "$350 - $600 USD"
+            description:
+              "A single-page website focused on one clear objective: promoting an offer, capturing leads, or presenting a service. Direct, minimalist, and engineered to convert visitors into clients.",
+            ideal: "Marketing campaigns, launches, or businesses seeking absolute clarity.",
           },
           catalog: {
             title: "Online Catalog",
-            description: "A digital space where customers can view all of your products, read descriptions, view photos, and check prices. Includes a button to place orders or make inquiries directly via WhatsApp.",
-            ideal: "Businesses with many products that want to streamline customer service and stop answering the same questions repeatedly.",
-            price_ars: "$600,000 - $1,200,000 ARS",
-            price_usd: "$600 - $1,200 USD"
+            description:
+              "A digital space where customers browse all your products, descriptions, photos, and prices — with direct WhatsApp order & inquiry integration to streamline daily sales.",
+            ideal: "Businesses with large product lines looking to speed up customer inquiries.",
           },
           ecommerce: {
             title: "E-commerce",
-            description: "A complete sales solution. Includes a shopping cart, real-time inventory management, shipping calculator, and integrated payment gateway (Mercado Pago). The customer pays, and the order is registered automatically.",
-            ideal: "Businesses that want to sell 24/7 and automate the entire process from purchase to payment confirmation.",
-            price_ars: "$1,500,000 - $4,000,000+ ARS",
-            price_usd: "$1,500 - $4,000+ USD"
+            description:
+              "A complete 24/7 sales platform with shopping cart, real-time inventory management, shipping calculation, and integrated payment gateway (Mercado Pago) with automatic order registration.",
+            ideal: "Businesses ready to sell 24/7 and automate purchase-to-payment workflows.",
           },
           custom: {
-            title: "Custom Web",
-            description: "Development of specific functionalities that do not exist in standard solutions. This can include appointment booking systems, complex admin panels, loyalty programs, or internal tools for your business.",
-            ideal: "Ventures that need a unique technical tool to optimize their logistics, administration, or user experience.",
-            price_ars: "To quote according to requirements (from $2,000,000 ARS)",
-            price_usd: "To quote according to requirements (from $2,000 USD)"
-          }
-        }
+            title: "Custom Web System",
+            description:
+              "Bespoke engineering for features standard templates cannot solve: booking systems, complex admin dashboards, loyalty programs, or internal operational tools.",
+            ideal: "Ventures needing a dedicated technical tool to optimize logistics or operations.",
+          },
+        },
       },
-
       contact: {
-        title: "Contact",
-        name: "Name",
-        email: "Email",
-        message: "Message",
-        send: "Send Message",
+        eyebrow: "CONTACT",
+        title: "Have a project or digital challenge in mind?",
+        card_eyebrow: "DIRECT CONTACT FORM",
+        card_subtitle:
+          "Tell me about your business goals and requirements. I'll review your case and get back to you with a clear technical proposal in less than 24 hours.",
+        availability: "Immediate availability",
+        service_label: "SERVICE TYPE",
+        name: "NAME & SURNAME",
+        name_placeholder: "Your name",
+        email: "EMAIL ADDRESS",
+        email_placeholder: "you@company.com",
+        phone: "PHONE",
+        phone_placeholder: "+54 9 11 1234-5678",
+        message: "PROJECT DETAILS OR REQUIREMENTS",
+        message_placeholder:
+          "Tell me about your project goal, key features, timeline, or any references...",
+        send: "Request proposal",
         sending: "Sending...",
         success: "Message sent successfully!",
         error: "Failed to send message!",
         check_fields: "Check the highlighted fields",
+        or_direct: "Direct channels",
       },
       footer: {
         brand_subtitle: "Professional Web Development",
         slogan: "Tailor-made solutions to take your business to the next level.",
-        links_title: "QUICK LINKS",
+        links_title: "NAVIGATION",
         links: {
           home: "Home",
-          about: "About Me",
+          about: "About",
           services: "Services",
-          contact: "Contact"
+          projects: "Projects",
+          stack: "Stack",
+          contact: "Contact",
         },
-        contact_title: "CONTACT",
+        contact_title: "DIRECT CONTACT",
         location: "Buenos Aires, Argentina",
-        rights: "© 2026 Duca Soluciones Web. All rights reserved."
+        rights: "© 2026 Duca Soluciones Web. All rights reserved.",
+        built_by: "Engineered by Genaro Duca",
       },
     },
   },
   es: {
     translation: {
       header: {
+        brand: "DUCA",
+        brand_sub: "Soluciones Web",
         portfolio: "Duca Soluciones Web",
+        home: "Inicio",
         about: "Sobre mí",
         projects: "Proyectos",
         services: "Servicios",
+        stack: "Stack",
         contact: "Contacto",
-        message:"Soluciones a medida para llevar tu negocio al siguiente nivel.",
-        badge: "Desarrollo Premium"
+        cta: "Iniciar proyecto",
+        message: "Soluciones a medida para llevar tu negocio al siguiente nivel.",
+        badge: "Desarrollo Premium",
+      },
+      hero: {
+        eyebrow: "DESARROLLO WEB FULL STACK — ESTUDIO INDEPENDIENTE",
+        title_line1: "Soluciones web",
+        title_line2: "& software para",
+        title_line3: "negocios que escalan",
+        description:
+          "Soy Genaro Duca, Desarrollador Web Full Stack detrás de Duca Soluciones Web. Diseño y construyo sistemas web a medida, tiendas online y landing pages de alto impacto con arquitectura moderna.",
+        cta_primary: "Solicitar propuesta",
+        cta_secondary: "Ver proyectos",
+        status_label: "ESTADO OPERATIVO",
+        status_available: "DISPONIBLE",
+        meta_profile_label: "DESARROLLADOR & ESTUDIO",
+        meta_profile_value: "Genaro Duca · Desarrollador Web Full Stack",
+        meta_focus_label: "ESPECIALIDADES",
+        meta_focus_value: "Sistemas a medida, E-commerce & Landing Pages",
+        meta_mode_label: "UBICACIÓN & MODALIDAD",
+        meta_mode_value: "Buenos Aires, AR — 100% Remoto (Latam & Exterior)",
+        meta_response_label: "TIEMPO DE RESPUESTA",
+        meta_response_value: "Propuesta técnica y cotización en < 24 hs",
+        footer_left: "INGENIERÍA Y DISEÑO SIN INTERMEDIARIOS",
+        footer_right: "DUCA SOLUCIONES WEB — BUENOS AIRES, AR",
       },
       about: {
-        title: "Sobre mí",
+        eyebrow: "SOBRE MÍ",
+        title: "Arquitectura moderna, ejecución directa",
         name: "Genaro Duca",
         description:
-          "Desarrollador Web Full Stack. <br> Me especializo en crear sistemas web a medida, integrando arquitectura moderna con un diseño enfocado en la experiencia de usuario.",
+          "Soy un Desarrollador Web Full Stack apasionado por construir soluciones digitales limpias, eficientes y escalables. Trabajo de forma directa con emprendimientos y empresas: desde el diseño enfocado en la experiencia de usuario hasta el desarrollo con React, NestJS y Supabase.",
+        pillars: {
+          profile: {
+            code: "GD",
+            title: "Genaro Duca",
+            role: "Fundador & Full Stack Developer",
+            description:
+              "Trabajo directo de punta a punta sin intermediarios comerciales. Enfoque en transformar necesidades reales de negocio en sistemas rápidos, claros y mantenibles.",
+            label: "ENFOQUE",
+            tags: ["Full Stack", "Sistemas a Medida", "UX Minimalista", "Escalabilidad"],
+          },
+          frontend: {
+            code: "FE",
+            title: "Frontend & Diseño UI",
+            role: "Interfaces Modernas & Conversión",
+            description:
+              "Desarrollo del lado del cliente enfocado en velocidad, claridad visual y experiencia fluida tanto en escritorio como en dispositivos móviles.",
+            label: "ESPECIALIDADES",
+            tags: ["React", "Tailwind CSS", "JavaScript", "HTML5 / CSS3", "Figma"],
+          },
+          backend: {
+            code: "BE",
+            title: "Backend & Datos",
+            role: "APIs, Bases de Datos & Automatización",
+            description:
+              "Diseño de bases de datos relacionales, manejo de stock en tiempo real, gestión automatizada de turnos y lógica de negocio robusta.",
+            label: "ESPECIALIDADES",
+            tags: ["NestJS", "Supabase", "TypeScript", "PostgreSQL", "MySQL"],
+          },
+        },
         services: "Mis Servicios",
         lets_chat: "Contáctame",
       },
       background: {
         title: "TRAYECTORIA",
-        p1: "Soy un Desarrollador Web Full Stack apasionado por construir soluciones digitales limpias, eficientes y escalables. Habiendo completado recientemente mi formación profesional, me concentro en la intersección de una arquitectura frontend moderna con React y una gestión backend utilizando NestJS (Node.js) y Supabase.",
-        p2: "Actualmente estoy desarrollando un sistema de gestión de finanzas personales para optimizar el control de gastos, ingresos y ahorro. Su objetivo es ofrecer una experiencia fluida y eficiente que permita a los usuarios tener un control total sobre sus finanzas de forma gratuita y libre.",
+        p1: "Soy un Desarrollador Web Full Stack apasionado por construir soluciones digitales limpias, eficientes y escalables. Me concentro en la intersección de una arquitectura frontend moderna con React y una gestión backend utilizando NestJS (Node.js) y Supabase.",
+        p2: "Actualmente desarrollo soluciones prácticas como Mis Finanzas para brindar control fluido y libre de gastos, ingresos y ahorros.",
       },
       tech_stack: {
-        title: "Tecnologías",
-        frontend: "Desarrollo Frontend",
-        backend: "Desarrollo Backend",
-        mobile: "Desarrollo Móvil",
+        eyebrow: "TECNOLOGÍAS",
+        title: "Stack técnico & herramientas",
+        subtitle:
+          "Tecnologías modernas y probadas en producción para garantizar rendimiento, escalabilidad y mantenimiento limpio.",
+        frontend: "Frontend",
+        backend: "Backend & Datos",
         tools: "Herramientas",
       },
       projects: {
-        title: "Proyectos",
+        eyebrow: "PROYECTOS",
+        title: "Proyectos seleccionados & sistemas reales",
+        subtitle:
+          "Una muestra de plataformas de gestión, aplicaciones web y sitios de alto impacto desarrollados de punta a punta.",
         expand: "Pantalla completa",
+        filters: {
+          all: "Todos",
+          systems: "Sistemas Web",
+          web: "Web & Apps",
+        },
+        visit_live: "Abrir proyecto en vivo",
+        preview_only: "Ver galería",
+        ina_category: "SISTEMA DE GESTIÓN",
+        ina_metric: "Stock en tiempo real · Ventas & Clientes",
         ina_description:
-          "Sistema de gestión de inventario y ventas desarrollado a medida. Es una aplicación integral para un emprendimiento de fragancias utilizando React y Supabase. Implementé una arquitectura escalable para el manejo de stock en tiempo real, registro de clientes y de ventas, priorizando una interfaz intuitiva y optimizada para la eficiencia operativa del negocio.",
-        catube_description:
-          "CatTube: Streaming, e-commerce & education desarrollo de una plataforma de video integral para creadores utilizando Node.js (Nest.js) y MySQL. Implementé una tienda online nativa, un módulo educativo y un sistema de descubrimiento personalizado, logrando una interfaz minimalista diseñada para centralizar la monetización, el aprendizaje y la interacción social en una sola experiencia fluida.",
+          "Sistema de gestión de inventario y ventas desarrollado a medida para un emprendimiento de fragancias con React y Supabase. Arquitectura escalable para control de stock en tiempo real, registro de clientes y seguimiento de ventas.",
+        opencourt_category: "WEB APP · TURNOS",
+        opencourt_metric: "Reservas automáticas · Sin superposiciones",
         opencourt_description:
-          "OpenCourt es una aplicación web integral diseñada para la gestión, organización y reserva automatizada de turnos de tenis. El sistema resuelve de manera eficiente la problemática de los turnos fijos y recurrentes mediante un diseño de arquitectura de base de datos optimizado, garantizando la disponibilidad en tiempo real y previniendo la superposición de horarios.",
-        misfinanzas_description:
-          "Mis Finanzas es una aplicación web destinada al control de gastos, ingresos y ahorros. Su objetivo es ofrecer una experiencia fluida y eficiente que permita a los usuarios tener un control total sobre sus finanzas de forma gratuita y libre.",
+          "OpenCourt es una aplicación web integral para la gestión, organización y reserva automatizada de turnos de tenis. Resuelve turnos fijos y recurrentes con una arquitectura de base de datos optimizada y disponibilidad en tiempo real.",
+        ducaagrimensura_category: "LANDING PAGE",
+        ducaagrimensura_metric: "Alta conversión · Diseño minimalista",
         ducaagrimensura_description:
-          "Diseño web minimalista de alto impacto para agrimensura, centrado en la conversión del usuario y en la presentación dinámica de soluciones técnicas.",
+          "Diseño web minimalista de alto impacto para un estudio de agrimensura, centrado en la conversión del usuario y en la presentación clara y dinámica de servicios técnicos.",
+        misfinanzas_category: "APP FINANZAS PERSONALES",
+        misfinanzas_metric: "100% Gratuita · Gastos, Ingresos & Ahorros",
+        misfinanzas_description:
+          "Mis Finanzas es una aplicación web destinada al control de gastos, ingresos y ahorros, diseñada para ofrecer una experiencia fluida y libre que dé control total sobre las finanzas personales.",
+        catube_description:
+          "CatTube: Plataforma integral de streaming, e-commerce y educación para creadores con Nest.js y MySQL.",
       },
-
       services: {
-        title: "Servicios",
-        subtitle: "Desarrollo web profesional adaptado a las necesidades de tu negocio, con rendimiento optimizado y diseño premium.",
-        currency: "Moneda",
-        ars: "ARS ($)",
-        usd: "USD ($)",
+        eyebrow: "SERVICIOS",
+        title: "Soluciones digitales de punta a punta",
+        subtitle:
+          "Desarrollo web profesional adaptado a las necesidades de tu negocio, con rendimiento optimizado y diseño de alto nivel.",
         ideal: "Ideal para:",
-        cta: "Consultar",
-        complexity: "Complejidad",
-        duration: "Tiempo estimado",
-        weeks: "semanas",
-        weeks_plural: "semanas",
-        a_convenir: "A convenir",
+        cta: "Consultar por WhatsApp",
         items: {
           landing: {
             title: "Landing Page",
-            description: "Es una página única, enfocada en un solo objetivo (por ejemplo: promocionar una oferta especial, captar contactos o presentar un nuevo servicio). Es directa, minimalista y diseñada para convertir visitantes en clientes.",
-            ideal: "Campañas de marketing, lanzamientos o negocios que quieren simplicidad absoluta.",
-            price_ars: "$350.000 - $600.000 ARS",
-            price_usd: "$350 - $600 USD"
+            description:
+              "Página única enfocada en un objetivo concreto: promocionar una oferta, captar contactos o presentar un servicio. Directa, minimalista y diseñada para convertir visitantes en clientes.",
+            ideal: "Campañas de marketing, lanzamientos o negocios que buscan simplicidad absoluta.",
           },
           catalog: {
             title: "Catálogo Online",
-            description: "Un espacio digital donde el cliente puede ver todos los productos, leer descripciones, ver fotos y consultar precios. Incluye un botón para realizar el pedido o consulta directamente por WhatsApp.",
+            description:
+              "Espacio digital donde tus clientes ven todos los productos, descripciones, fotos y precios, con botón directo para realizar pedidos o consultas por WhatsApp sin fricción.",
             ideal: "Negocios con muchos productos que quieren agilizar la atención al cliente.",
-            price_ars: "$600.000 - $1.200.000 ARS",
-            price_usd: "$600 - $1,200 USD"
           },
           ecommerce: {
             title: "E-commerce",
-            description: "Una solución completa de ventas. Incluye carrito de compras, gestión de inventario en tiempo real, cálculo de envíos y pasarela de pagos integrada (Mercado Pago). El cliente paga y el pedido queda registrado automáticamente.",
-            ideal: "Negocios que quieren vender las 24 horas y automatizar el proceso completo desde la compra hasta la confirmación de pago.",
-            price_ars: "$1.500.000 - $4.000.000+ ARS",
-            price_usd: "$1,500 - $4,000+ USD"
+            description:
+              "Solución completa de ventas online: carrito de compras, inventario en tiempo real, cálculo de envíos y pasarela integrada (Mercado Pago) con registro automático de pedidos.",
+            ideal: "Negocios que quieren vender 24/7 y automatizar todo el proceso de compra.",
           },
           custom: {
             title: "Web a Medida",
-            description: "Desarrollo de funcionalidades específicas que no existen en el estándar. Esto puede incluir sistemas de gestión de turnos, paneles de administración complejos, sistemas de fidelización o herramientas internas para el negocio.",
-            ideal: "Emprendimientos que necesitan una herramienta técnica única para optimizar su logística, administración o experiencia de usuario.",
-            price_ars: "A cotizar según requerimientos (desde $2.000.000 ARS)",
-            price_usd: "A cotizar según requerimientos (desde $2.000 USD)"
-          }
-        }
-      },
-
+            description:
+              "Desarrollo de funcionalidades específicas fuera de lo estándar: sistemas de gestión de turnos, paneles administrativos complejos, fidelización o herramientas internas.",
+            ideal: "Emprendimientos que necesitan una herramienta técnica única para optimizar su operación.",
+          },
+        },
+      }, 
       contact: {
-        title: "Contacto",
-        name: "Nombre",
-        email: "Correo",
-        message: "Mensaje",
-        send: "Enviar Mensaje",
+        eyebrow: "CONTACTO",
+        title: "¿Tenés un proyecto o desafío digital en mente?",
+        card_eyebrow: "FORMULARIO DE CONTACTO DIRECTO",
+        card_subtitle:
+          "Contame sobre tu negocio o requerimiento técnico y te respondo con una propuesta clara y estimación en menos de 24 horas hábiles.",
+        availability: "Disponibilidad inmediata",
+        service_label: "TIPO DE SERVICIO REQUERIDO",
+        name: "NOMBRE & APELLIDO",
+        name_placeholder: "Tu nombre",
+        email: "EMAIL",
+        email_placeholder: "nombre@tuempresa.com",
+        phone: "TELÉFONO",
+        phone_placeholder: "+54 9 2284 123456",
+        message: "DETALLES DEL PROYECTO O REQUERIMIENTOS",
+        message_placeholder:
+          "Contame sobre el objetivo del proyecto, funcionalidades clave o referencias...",
+        send: "Solicitar propuesta",
         sending: "Enviando...",
         success: "¡Mensaje enviado con éxito!",
         error: "¡Error al enviar el mensaje!",
         check_fields: "Revisa los campos resaltados",
+        or_direct: "Canales directos",
       },
       footer: {
         brand_subtitle: "Desarrollo Web Profesional",
         slogan: "Soluciones a medida para llevar tu negocio al siguiente nivel.",
-        links_title: "ENLACES RÁPIDOS",
+        links_title: "NAVEGACIÓN",
         links: {
           home: "Inicio",
           about: "Sobre Mí",
           services: "Servicios",
-          contact: "Contacto"
+          projects: "Proyectos",
+          stack: "Stack",
+          contact: "Contacto",
         },
-        contact_title: "CONTACTO",
+        contact_title: "CONTACTO DIRECTO",
         location: "Buenos Aires, Argentina",
-        rights: "© 2026 Duca Soluciones Web. Todos los derechos reservados."
+        rights: "© 2026 Duca Soluciones Web. Todos los derechos reservados.",
+        built_by: "Desarrollado por Genaro Duca",
       },
     },
   },

@@ -1,14 +1,14 @@
 import React, { useState, useEffect } from "react";
-import { FaArrowUp } from "react-icons/fa";
+import { FiArrowUp } from "react-icons/fi";
 
 const ScrollToTop = () => {
   const [isVisible, setIsVisible] = useState(false);
 
   useEffect(() => {
     const toggleVisibility = () => {
-      setIsVisible(window.scrollY > 300);
+      setIsVisible(window.scrollY > 420);
     };
-    window.addEventListener("scroll", toggleVisibility);
+    window.addEventListener("scroll", toggleVisibility, { passive: true });
     return () => window.removeEventListener("scroll", toggleVisibility);
   }, []);
 
@@ -16,17 +16,17 @@ const ScrollToTop = () => {
     window.scrollTo({ top: 0, behavior: "smooth" });
   };
 
+  if (!isVisible) return null;
+
   return (
-    <>
-      {isVisible && (
-        <button
-          onClick={scrollToTop}
-          className="fixed bottom-[30px] right-[30px] w-[50px] h-[50px] bg-[var(--electric-purple)] text-white border-none rounded-full cursor-pointer z-[1000] flex items-center justify-center [animation:fadeIn_0.3s_ease] hover:-translate-y-[5px] max-[768px]:bottom-[10px] max-[768px]:right-[10px]"
-        >
-          <FaArrowUp size={20} />
-        </button>
-      )}
-    </>
+    <button
+      type="button"
+      onClick={scrollToTop}
+      aria-label="Scroll to top"
+      className="fixed bottom-6 right-6 z-40 h-11 w-11 border border-[var(--border-strong)] bg-[var(--surface-1)] hover:border-[var(--accent)] hover:text-[var(--accent-text)] text-[var(--text-primary)] flex items-center justify-center transition-colors duration-200 cursor-pointer [animation:fadeIn_0.2s_ease]"
+    >
+      <FiArrowUp size={17} />
+    </button>
   );
 };
 

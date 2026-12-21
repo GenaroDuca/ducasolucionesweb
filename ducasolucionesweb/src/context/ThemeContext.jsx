@@ -5,9 +5,9 @@ export const ThemeContext = createContext();
 
 export const ThemeProvider = ({ children }) => {
   const [isDark, setIsDark] = useState(() => {
-    // Check localStorage first, default to false (light mode) or system preference
     const savedTheme = localStorage.getItem("theme");
-    return savedTheme === "dark";
+    if (savedTheme === "light") return false;
+    return true; // Default to obsidian dark theme
   });
 
   useEffect(() => {
