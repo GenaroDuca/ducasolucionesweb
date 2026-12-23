@@ -15,7 +15,8 @@ const resources = {
         stack: "Stack",
         contact: "Contact",
         cta: "Start project",
-        message: "Tailor-made solutions to take your business to the next level",
+        message:
+          "Tailor-made solutions to take your business to the next level",
         badge: "Premium Development",
       },
       hero: {
@@ -24,7 +25,7 @@ const resources = {
         title_line2: "systems & software",
         title_line3: "built to scale",
         description:
-          "I'm Genaro Duca, Full Stack Web Developer behind Duca Soluciones Web. I build tailor-made web platforms, high-converting landing pages, and e-commerce solutions combining modern architecture with clean user experience.",
+          "I'm Genaro Duca, a Full Stack Web Developer. I build custom software, solid systems, and results-driven landing pages. I turn your ideas into real digital products.",
         cta_primary: "Request proposal",
         cta_secondary: "View projects",
         status_label: "OPERATIONAL STATUS",
@@ -34,7 +35,7 @@ const resources = {
         meta_focus_label: "CORE SPECIALTIES",
         meta_focus_value: "Custom Web Systems, E-commerce & Landing Pages",
         meta_mode_label: "LOCATION & COVERAGE",
-        meta_mode_value: "Buenos Aires, AR — 100% Remote (Latam & Global)",
+        meta_mode_value: "Buenos Aires, AR — 100% Remote",
         meta_response_label: "RESPONSE TIME",
         meta_response_value: "Direct technical quote in < 24 hours",
         footer_left: "DIRECT ENGINEERING WITHOUT INTERMEDIARIES",
@@ -63,7 +64,13 @@ const resources = {
             description:
               "Responsive, accessible, and fast client-side engineering. Every interface is crafted for clarity, speed, and intuitive daily use on desktop and mobile.",
             label: "SPECIALTIES",
-            tags: ["React", "Tailwind CSS", "JavaScript", "HTML5 / CSS3", "Figma"],
+            tags: [
+              "React",
+              "Tailwind CSS",
+              "JavaScript",
+              "HTML5 / CSS3",
+              "Figma",
+            ],
           },
           backend: {
             code: "BE",
@@ -136,25 +143,29 @@ const resources = {
             title: "Landing Page",
             description:
               "A single-page website focused on one clear objective: promoting an offer, capturing leads, or presenting a service. Direct, minimalist, and engineered to convert visitors into clients.",
-            ideal: "Marketing campaigns, launches, or businesses seeking absolute clarity.",
+            ideal:
+              "Marketing campaigns, launches, or businesses seeking absolute clarity.",
           },
           catalog: {
             title: "Online Catalog",
             description:
               "A digital space where customers browse all your products, descriptions, photos, and prices — with direct WhatsApp order & inquiry integration to streamline daily sales.",
-            ideal: "Businesses with large product lines looking to speed up customer inquiries.",
+            ideal:
+              "Businesses with large product lines looking to speed up customer inquiries.",
           },
           ecommerce: {
             title: "E-commerce",
             description:
               "A complete 24/7 sales platform with shopping cart, real-time inventory management, shipping calculation, and integrated payment gateway (Mercado Pago) with automatic order registration.",
-            ideal: "Businesses ready to sell 24/7 and automate purchase-to-payment workflows.",
+            ideal:
+              "Businesses ready to sell 24/7 and automate purchase-to-payment workflows.",
           },
           custom: {
             title: "Custom Web System",
             description:
               "Bespoke engineering for features standard templates cannot solve: booking systems, complex admin dashboards, loyalty programs, or internal operational tools.",
-            ideal: "Ventures needing a dedicated technical tool to optimize logistics or operations.",
+            ideal:
+              "Ventures needing a dedicated technical tool to optimize logistics or operations.",
           },
         },
       },
@@ -184,7 +195,8 @@ const resources = {
       },
       footer: {
         brand_subtitle: "Professional Web Development",
-        slogan: "Tailor-made solutions to take your business to the next level.",
+        slogan:
+          "Tailor-made solutions to take your business to the next level.",
         links_title: "NAVIGATION",
         links: {
           home: "Home",
@@ -214,7 +226,8 @@ const resources = {
         stack: "Stack",
         contact: "Contacto",
         cta: "Iniciar proyecto",
-        message: "Soluciones a medida para llevar tu negocio al siguiente nivel.",
+        message:
+          "Soluciones a medida para llevar tu negocio al siguiente nivel.",
         badge: "Desarrollo Premium",
       },
       hero: {
@@ -223,7 +236,7 @@ const resources = {
         title_line2: "& software para",
         title_line3: "negocios que escalan",
         description:
-          "Soy Genaro Duca, Desarrollador Web Full Stack detrás de Duca Soluciones Web. Diseño y construyo sistemas web a medida, tiendas online y landing pages de alto impacto con arquitectura moderna.",
+          "Soy Genaro Duca, Desarrollador Web Full Stack. Construyo software a medida, sistemas sólidos y landing pages que cumplen su objetivo. Me encargo de transformar tus ideas en productos digitales reales.",
         cta_primary: "Solicitar propuesta",
         cta_secondary: "Ver proyectos",
         status_label: "ESTADO OPERATIVO",
@@ -233,7 +246,7 @@ const resources = {
         meta_focus_label: "ESPECIALIDADES",
         meta_focus_value: "Sistemas a medida, E-commerce & Landing Pages",
         meta_mode_label: "UBICACIÓN & MODALIDAD",
-        meta_mode_value: "Buenos Aires, AR — 100% Remoto (Latam & Exterior)",
+        meta_mode_value: "Buenos Aires, AR — 100% Remoto",
         meta_response_label: "TIEMPO DE RESPUESTA",
         meta_response_value: "Propuesta técnica y cotización en < 24 hs",
         footer_left: "INGENIERÍA Y DISEÑO SIN INTERMEDIARIOS",
@@ -253,7 +266,12 @@ const resources = {
             description:
               "Trabajo directo de punta a punta sin intermediarios comerciales. Enfoque en transformar necesidades reales de negocio en sistemas rápidos, claros y mantenibles.",
             label: "ENFOQUE",
-            tags: ["Full Stack", "Sistemas a Medida", "UX Minimalista", "Escalabilidad"],
+            tags: [
+              "Full Stack",
+              "Sistemas a Medida",
+              "UX Minimalista",
+              "Escalabilidad",
+            ],
           },
           frontend: {
             code: "FE",
@@ -262,7 +280,13 @@ const resources = {
             description:
               "Desarrollo del lado del cliente enfocado en velocidad, claridad visual y experiencia fluida tanto en escritorio como en dispositivos móviles.",
             label: "ESPECIALIDADES",
-            tags: ["React", "Tailwind CSS", "JavaScript", "HTML5 / CSS3", "Figma"],
+            tags: [
+              "React",
+              "Tailwind CSS",
+              "JavaScript",
+              "HTML5 / CSS3",
+              "Figma",
+            ],
           },
           backend: {
             code: "BE",
@@ -335,28 +359,32 @@ const resources = {
             title: "Landing Page",
             description:
               "Página única enfocada en un objetivo concreto: promocionar una oferta, captar contactos o presentar un servicio. Directa, minimalista y diseñada para convertir visitantes en clientes.",
-            ideal: "Campañas de marketing, lanzamientos o negocios que buscan simplicidad absoluta.",
+            ideal:
+              "Campañas de marketing, lanzamientos o negocios que buscan simplicidad absoluta.",
           },
           catalog: {
             title: "Catálogo Online",
             description:
               "Espacio digital donde tus clientes ven todos los productos, descripciones, fotos y precios, con botón directo para realizar pedidos o consultas por WhatsApp sin fricción.",
-            ideal: "Negocios con muchos productos que quieren agilizar la atención al cliente.",
+            ideal:
+              "Negocios con muchos productos que quieren agilizar la atención al cliente.",
           },
           ecommerce: {
             title: "E-commerce",
             description:
               "Solución completa de ventas online: carrito de compras, inventario en tiempo real, cálculo de envíos y pasarela integrada (Mercado Pago) con registro automático de pedidos.",
-            ideal: "Negocios que quieren vender 24/7 y automatizar todo el proceso de compra.",
+            ideal:
+              "Negocios que quieren vender 24/7 y automatizar todo el proceso de compra.",
           },
           custom: {
             title: "Web a Medida",
             description:
               "Desarrollo de funcionalidades específicas fuera de lo estándar: sistemas de gestión de turnos, paneles administrativos complejos, fidelización o herramientas internas.",
-            ideal: "Emprendimientos que necesitan una herramienta técnica única para optimizar su operación.",
+            ideal:
+              "Emprendimientos que necesitan una herramienta técnica única para optimizar su operación.",
           },
         },
-      }, 
+      },
       contact: {
         eyebrow: "CONTACTO",
         title: "¿Tenés un proyecto o desafío digital en mente?",
@@ -383,7 +411,8 @@ const resources = {
       },
       footer: {
         brand_subtitle: "Desarrollo Web Profesional",
-        slogan: "Soluciones a medida para llevar tu negocio al siguiente nivel.",
+        slogan:
+          "Soluciones a medida para llevar tu negocio al siguiente nivel.",
         links_title: "NAVEGACIÓN",
         links: {
           home: "Inicio",

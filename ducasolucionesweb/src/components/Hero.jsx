@@ -74,7 +74,7 @@ const Hero = () => {
           <div className="lg:col-span-5 w-full">
             <div className="border border-[var(--border-color)] bg-[var(--surface-1)] p-6 md:p-7 text-left">
               {/* Top Status Row */}
-              <div className="flex items-center justify-between gap-4 pb-5 border-b border-[var(--border-color)]">
+              {/* <div className="flex items-center justify-between gap-4 pb-5 border-b border-[var(--border-color)]">
                 <span className="font-mono-tech text-[10px] uppercase tracking-[0.18em] text-[var(--text-muted)]">
                   {t("hero.status_label")}
                 </span>
@@ -82,7 +82,7 @@ const Hero = () => {
                   <span className="h-1.5 w-1.5 rounded-full bg-[var(--status-lime)] status-dot" />
                   {t("hero.status_available")}
                 </span>
-              </div>
+              </div> */}
 
               {/* Metadata Rows */}
               <div className="flex flex-col">
@@ -92,7 +92,7 @@ const Hero = () => {
                     className={`py-4 flex flex-col gap-1.5 ${
                       index !== statusRows.length - 1
                         ? "border-b border-[var(--border-color)]"
-                        : "pb-0"
+                        : ""
                     }`}
                   >
                     <span className="font-mono-tech text-[10px] uppercase tracking-[0.16em] text-[var(--text-muted)]">
